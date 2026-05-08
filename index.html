@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAMMM | Home Essentials Delivered in Minutes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-brand">DAMMM</div>
+        <div class="nav-search">
+            <i class="ri-search-line"></i>
+            <input type="text" placeholder="Search for smart plugs, lamps, cleaner...">
+        </div>
+        <div class="nav-actions">
+            <button class="icon-btn"><i class="ri-user-line"></i></button>
+            <button class="cart-btn" id="cartToggle">
+                <i class="ri-shopping-bag-line"></i>
+                <span class="cart-badge" id="cartBadge">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart" id="closeCart"><i class="ri-close-line"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart-message">Your cart is empty. Start shopping fast!</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotalValue">₹0</span>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">Checkout Now <i class="ri-arrow-right-line"></i></button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-bg">
+            <img src="assets/hero-bg.jpg" alt="Modern Home Interior" id="heroImage" class="hero-img">
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">⚡ Delivery in 15 Minutes</div>
+            <h1 class="hero-title">Upgrade Your Space. <br><span class="text-gradient">Faster Than Ever.</span></h1>
+            <p class="hero-subtitle">Premium home essentials, decor, and smart gadgets delivered directly to your door in minutes. Don't wait to make your house a home.</p>
+            <button class="primary-btn pulse-anim" id="shopNowBtn">Shop Collection <i class="ri-arrow-right-line"></i></button>
+        </div>
+    </header>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="category-grid">
+            <div class="category-card">
+                <div class="cat-icon"><i class="ri-home-wifi-line"></i></div>
+                <h3>Smart Home</h3>
+            </div>
+            <div class="category-card">
+                <div class="cat-icon"><i class="ri-cup-line"></i></div>
+                <h3>Kitchenware</h3>
+            </div>
+            <div class="category-card">
+                <div class="cat-icon"><i class="ri-plant-line"></i></div>
+                <h3>Decor</h3>
+            </div>
+            <div class="category-card">
+                <div class="cat-icon"><i class="ri-sparkling-line"></i></div>
+                <h3>Cleaning</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Products -->
+    <section class="products">
+        <div class="section-header">
+            <h2 class="section-title">Trending Right Now</h2>
+            <a href="#" class="view-all">View All <i class="ri-arrow-right-s-line"></i></a>
+        </div>
+        
+        <div class="product-grid" id="productGrid">
+            <!-- Products will be injected here via JS -->
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="feature-item">
+            <div class="feature-icon"><i class="ri-rocket-line"></i></div>
+            <div class="feature-text">
+                <h3>15-Min Delivery</h3>
+                <p>Lightning fast, zero waiting.</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon"><i class="ri-shield-star-line"></i></div>
+            <div class="feature-text">
+                <h3>Premium Quality</h3>
+                <p>Curated top-tier products.</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon"><i class="ri-refund-2-line"></i></div>
+            <div class="feature-text">
+                <h3>Instant Returns</h3>
+                <p>No questions asked policy.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>DAMMM</h2>
+                <p>The future of home quick-commerce.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Support</a>
+                <a href="#">Terms</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 DAMMM Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
